@@ -52,6 +52,12 @@
     <Compile Include="MainForm.Designer.cs">
       <DependentUpon>MainForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="POS_Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="POS_Admin.Designer.cs">
+      <DependentUpon>POS_Admin.cs</DependentUpon>
+    </Compile>
     <Compile Include="posCashier.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -63,6 +69,12 @@
     </Compile>
     <Compile Include="posCashier_Order.Designer.cs">
       <DependentUpon>posCashier_Order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OrderingPOS_Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OrderingPOS_Admin.Designer.cs">
+      <DependentUpon>OrderingPOS_Admin.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -81,11 +93,17 @@
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="POS_Admin.resx">
+      <DependentUpon>POS_Admin.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="posCashier.resx">
       <DependentUpon>posCashier.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="posCashier_Order.resx">
       <DependentUpon>posCashier_Order.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OrderingPOS_Admin.resx">
+      <DependentUpon>OrderingPOS_Admin.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
